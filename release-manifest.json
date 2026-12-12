@@ -3,8 +3,8 @@
   "displayName": "废铁星途",
   "platform": "Web",
   "godotVersion": "4.7.2.stable.official.ed1daf0bf",
-  "sourceCommit": "e6aaf1fb96eacf30ed4c300a856c284e237090ac",
-  "builtAt": "2026-12-12T15:31:51Z",
+  "sourceCommit": "d09456baf3b3b3f8d93e8d3598dca4bb6944dd3f",
+  "builtAt": "2026-12-12T15:54:33Z",
   "build": {
     "preset": "Web",
     "threads": false,
@@ -12,10 +12,11 @@
     "staging": "Runtime assets and game only, without Flight Deck autoload or editor plugin. Localized HTML title and language."
   },
   "verifiedScope": {
-    "integrated": "PASSED: static check, 189 unit cases, 9 scenarios",
+    "integrated": "PASSED: static check, 190 unit cases, 9 scenarios",
     "isolatedPackBoot": "passed",
-    "webSmoke": "Edge desktop, local HTTP: boot, switch form, move, star map, save, reload and restore",
-    "pckEntries": 224
+    "webSmoke": "Edge desktop, local HTTP: mounted movement, switch form, star map, save, reload and restore",
+    "pckEntries": 224,
+    "motion": "Native 30 fps capture: start, sustained running, stop and thruster cruise. Flat-ground support checked on three biped models."
   },
   "limitations": [
     "No depth-of-field blur on WebGL 2.",
@@ -36,7 +37,7 @@
     },
     "index.html": {
       "sizeBytes": 5462,
-      "sha256": "783f777a16cffb85a0c7a2d11ee453aee09b38b79b5024281db6d0aa9a846857"
+      "sha256": "97aba39b10ef645a2052bfcb3dc1864a31b3ec2dda4301661a473c32a5ebb6c5"
     },
     "index.icon.png": {
       "sizeBytes": 2293,
@@ -47,8 +48,8 @@
       "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
     },
     "index.pck": {
-      "sizeBytes": 11204860,
-      "sha256": "100731e4eea18454b830ddd5914003c1664fc3068e9d7fe1e46878de42436408"
+      "sizeBytes": 11206620,
+      "sha256": "4e307aa4d78af84f4e04919ec35c547cfe9f69defdceea0892ecbce149a600b4"
     },
     "index.png": {
       "sizeBytes": 21443,
